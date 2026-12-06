@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/dreadster3/hindsight-hybrid-authentication/compare/v1.3.0...v1.3.1) (2026-12-06)
+
+
+### Miscellaneous Chores
+
+* **deps:** update ghcr.io/vectorize-io/hindsight docker tag to v1.3.1 ([#47](https://github.com/dreadster3/hindsight-hybrid-authentication/issues/47)) ([2ea6875](https://github.com/dreadster3/hindsight-hybrid-authentication/commit/2ea6875a8c70f8936cf678fa79bfa6013cf9e103))
+
 ## [1.3.0](https://github.com/dreadster3/hindsight-hybrid-authentication/compare/v1.2.3...v1.3.0) (2026-11-27)
 
 
