@@ -19,7 +19,7 @@
 # `:latest-slim` (linux/amd64 + linux/arm64), so two builds of this commit
 # produce the same image. Moving to a newer Hindsight is an explicit digest
 # bump, never a tag that silently moved underneath the deployment.
-FROM ghcr.io/vectorize-io/hindsight:1.3.1-slim@sha256:16f12a9518a3b736bd48ed19b764dcc18130fbbbd167e7856f9a473aa695076d
+FROM ghcr.io/vectorize-io/hindsight:1.3.2-slim@sha256:f2ab0f354aca70d376f729cbc5258eb7491395c047ca7ba247052601f1ef3434
 
 # Install into the server's virtualenv explicitly. It was created by `uv sync`
 # and ships no `pip` of its own, so a bare `pip install` would land in user
